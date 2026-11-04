@@ -1,15 +1,102 @@
-import { border, eyebrow, muted, pageTitle } from "../lib/styles";
+import type { IconType } from "react-icons";
+import { FiMonitor, FiMousePointer, FiTerminal } from "react-icons/fi";
+import {
+  SiAntdesign, SiBootstrap, SiChartdotjs, SiCss, SiEslint, SiFigma,
+  SiGit, SiGithub, SiGithubactions, SiGsap, SiHtml5, SiJavascript,
+  SiJest, SiLighthouse, SiMui, SiNextdotjs, SiOpenai, SiPrettier,
+  SiReact, SiRedux, SiTailwindcss, SiTestinglibrary, SiTypescript, SiVercel,
+} from "react-icons/si";
+import { TbApi, TbDevices } from "react-icons/tb";
+import { eyebrow, muted, pageTitle } from "../lib/styles";
+import styles from "./Skills.module.css";
 
-const skills = ["React.js", "Next.js", "Redux Toolkit", "JavaScript", "TypeScript", "Chart.js", "REST API", "HTML5", "CSS3", "Tailwind CSS", "Material UI", "Ant Design", "GSAP", "Bootstrap", "Figma", "Git", "GitHub", "Browser DevTools"];
+const skillGroups: { title: string; skills: { name: string; icon: IconType }[] }[] = [
+  {
+    title: "Languages",
+    skills: [
+      { name: "JavaScript (ES6+)", icon: SiJavascript },
+      { name: "TypeScript", icon: SiTypescript },
+      { name: "HTML5", icon: SiHtml5 },
+      { name: "CSS3", icon: SiCss },
+    ],
+  },
+  {
+    title: "Frameworks & Libraries",
+    skills: [
+      { name: "React.js", icon: SiReact },
+      { name: "Next.js", icon: SiNextdotjs },
+      { name: "Redux Toolkit", icon: SiRedux },
+      { name: "Context API", icon: SiReact },
+      { name: "Chart.js", icon: SiChartdotjs },
+      { name: "GSAP", icon: SiGsap },
+    ],
+  },
+  {
+    title: "UI & Styling",
+    skills: [
+      { name: "Tailwind CSS", icon: SiTailwindcss },
+      { name: "Material UI", icon: SiMui },
+      { name: "Ant Design", icon: SiAntdesign },
+      { name: "Responsive Design", icon: TbDevices },
+      { name: "Bootstrap", icon: SiBootstrap },
+    ],
+  },
+  {
+    title: "Testing & Quality",
+    skills: [
+      { name: "Jest", icon: SiJest },
+      { name: "React Testing Library", icon: SiTestinglibrary },
+      { name: "ESLint", icon: SiEslint },
+      { name: "Prettier", icon: SiPrettier },
+      { name: "Lighthouse", icon: SiLighthouse },
+    ],
+  },
+  {
+    title: "CI/CD & Deployment",
+    skills: [
+      { name: "GitHub Actions", icon: SiGithubactions },
+      { name: "Vercel", icon: SiVercel },
+      { name: "Git", icon: SiGit },
+      { name: "GitHub", icon: SiGithub },
+    ],
+  },
+  {
+    title: "Tools & AI",
+    skills: [
+      { name: "REST APIs", icon: TbApi },
+      { name: "Figma", icon: SiFigma },
+      { name: "Cursor", icon: FiMousePointer },
+      { name: "Codex", icon: FiTerminal },
+      { name: "ChatGPT", icon: SiOpenai },
+      { name: "Browser DevTools", icon: FiMonitor },
+    ],
+  },
+];
 
 export default function Skills() {
   return (
     <section className="pt-[65px] min-[701px]:pt-[95px]" aria-labelledby="skills-title">
       <p className={eyebrow}>Tools I work with</p>
       <h1 id="skills-title" className={pageTitle}>Skills</h1>
-      <ul className="mt-10 flex flex-wrap gap-4">
-        {skills.map((skill) => <li key={skill} className={`border px-[18px] py-2.5 ${border} ${muted}`}>{skill}</li>)}
-      </ul>
+      <p className={`${styles.intro} ${muted}`}>The stack I use to build, refine, and ship web experiences.</p>
+      <div className={styles.grid}>
+        {skillGroups.map((group, index) => (
+          <section key={group.title} className={styles.card} aria-labelledby={`skill-group-${index}`}>
+            <div className={styles.heading}>
+              <span className={styles.number} aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+              <h2 id={`skill-group-${index}`} className={styles.title}>{group.title}</h2>
+            </div>
+            <ul className={styles.skills}>
+              {group.skills.map(({ name, icon: Icon }) => (
+                <li key={name} className={styles.skill}>
+                  <span className={styles.icon}><Icon aria-hidden="true" /></span>
+                  <span className={styles.name}>{name}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
     </section>
   );
 }
