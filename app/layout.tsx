@@ -1,21 +1,31 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-import { container, interactive } from "./lib/styles";
+import Motion from "./components/Motion";
 
+const generalSans = localFont({
+  src: [
+    { path: "../public/font/GeneralSans-Regular.otf", weight: "400", style: "normal" },
+    { path: "../public/font/GeneralSans-Semibold.otf", weight: "600", style: "normal" },
+  ],
+  variable: "--font-sans",
+  display: "swap",
+});
 export const metadata: Metadata = { title: "Muneeb | Frontend UI Developer" };
-const themeScript = `(function(){var theme;try{theme=localStorage.getItem('portfolio-theme')}catch(e){}if(theme!=='light'&&theme!=='dark'){theme='dark'}document.documentElement.dataset.theme=theme})();`;
+const themeScript = `(function(){var theme;try{theme=localStorage.getItem('portfolio-theme')}catch(e){}if(theme!=='light'&&theme!=='dark'){theme='light'}document.documentElement.dataset.theme=theme})();`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="dark" className="min-h-full bg-white [color-scheme:light] data-[theme=dark]:bg-[#111113] data-[theme=dark]:[color-scheme:dark]" suppressHydrationWarning>
+    <html lang="en" data-theme="light" className={generalSans.variable} suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
-      <body className="m-0 bg-white font-[Arial,Helvetica,sans-serif] text-base leading-[26px] text-[#1b1b1d] antialiased selection:bg-[#737580] selection:text-white min-[701px]:text-[17px] [html[data-theme=dark]_&]:bg-[#111113] [html[data-theme=dark]_&]:text-[#ededee]">
-        <a className={`fixed top-3 left-3 z-10 -translate-y-[150%] bg-[#1b1b1d] px-4 py-2.5 text-white focus:translate-y-0 ${interactive}`} href="#main-content">Skip to content</a>
+      <body>
+        <a className="skip-link" href="#main-content">Skip to content</a>
         <Navbar />
-        <main id="main-content" className={container}>{children}</main>
+        <main id="main-content" className="site-container">{children}</main>
         <Footer />
+        <Motion />
       </body>
     </html>
   );

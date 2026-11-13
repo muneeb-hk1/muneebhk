@@ -1,16 +1,13 @@
 import Link from "next/link";
-import { border, container, interactive, muted } from "../lib/styles";
+import { FiArrowUpRight } from "react-icons/fi";
 
 export default function Footer() {
   return (
-    <footer className={`mt-[65px] border-t pt-5 pb-9 ${container} ${border}`}>
-      <nav className={`flex flex-wrap gap-x-7 gap-y-1 text-sm leading-[22px] ${muted}`} aria-label="Portfolio navigation">
-        <Link className={`inline-flex min-h-11 items-center ${interactive}`} href="/">Home</Link>
-        <Link className={`inline-flex min-h-11 items-center ${interactive}`} href="/tech">Skills</Link>
-        <Link className={`inline-flex min-h-11 items-center ${interactive}`} href="/experience">Experience</Link>
-        <Link className={`inline-flex min-h-11 items-center ${interactive}`} href="/projects">Projects</Link>
-        <a className={`inline-flex min-h-11 items-center gap-1 ${interactive}`} href="https://wa.me/919569034040" target="_blank" rel="noopener noreferrer">Contact <span aria-hidden="true">↗</span></a>
-      </nav>
+    <footer className="site-footer">
+      <div className="site-container">
+        <div className="footer-top"><Link href="/" className="footer-wordmark">Muneeb<span>.</span></Link><a className="footer-email" href="mailto:muneebkhan9569@gmail.com">muneebkhan9569@gmail.com <FiArrowUpRight aria-hidden="true" /></a></div>
+        <div className="footer-bottom"><span className="eyebrow">Frontend Software Engineer</span><nav aria-label="Portfolio navigation"><Link href="/">Home</Link><Link href="/tech">Skills</Link><Link href="/experience">Experience</Link><Link href="/projects">Projects</Link><a href="https://wa.me/919569034040" target="_blank" rel="noopener noreferrer">Contact <FiArrowUpRight aria-hidden="true" /></a></nav><a className="back-top" href="#main-content" aria-label="Back to top">↑</a></div>
+      </div>
     </footer>
   );
 }

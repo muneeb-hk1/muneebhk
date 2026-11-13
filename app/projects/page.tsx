@@ -1,12 +1,10 @@
 import ProjectGrid from "../components/ProjectGrid";
-import { eyebrow, pageTitle } from "../lib/styles";
 
 export default function Projects() {
   return (
-    <section className="pt-[65px] min-[701px]:pt-[95px]">
-      <p className={eyebrow}>Selected work</p>
-      <h1 className={pageTitle}>Projects</h1>
-      <div className="mt-[45px]"><ProjectGrid /></div>
+    <section className="inner-page" aria-labelledby="projects-title">
+      <div className="page-heading"><p className="eyebrow"><span className="status-dot" /> Selected work</p><h1 id="projects-title" className="page-title">Projects<span className="accent-period">.</span></h1><span className="page-index" aria-hidden="true">03 / WORK</span></div>
+      <ProjectGrid />
     </section>
   );
 }

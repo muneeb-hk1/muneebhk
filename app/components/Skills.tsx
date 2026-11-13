@@ -7,7 +7,6 @@ import {
   SiReact, SiRedux, SiTailwindcss, SiTestinglibrary, SiTypescript, SiVercel,
 } from "react-icons/si";
 import { TbApi, TbDevices } from "react-icons/tb";
-import { eyebrow, muted, pageTitle } from "../lib/styles";
 import styles from "./Skills.module.css";
 
 const skillGroups: { title: string; skills: { name: string; icon: IconType }[] }[] = [
@@ -75,13 +74,16 @@ const skillGroups: { title: string; skills: { name: string; icon: IconType }[] }
 
 export default function Skills() {
   return (
-    <section className="pt-[65px] min-[701px]:pt-[95px]" aria-labelledby="skills-title">
-      <p className={eyebrow}>Tools I work with</p>
-      <h1 id="skills-title" className={pageTitle}>Skills</h1>
-      <p className={`${styles.intro} ${muted}`}>The stack I use to build, refine, and ship web experiences.</p>
+    <section className="inner-page" aria-labelledby="skills-title">
+      <div className="page-heading">
+        <p className="eyebrow"><span className="status-dot" /> Tools I work with</p>
+        <h1 id="skills-title" className="page-title">Skills<span className="accent-period">.</span></h1>
+        <p className="body-copy">The stack I use to build, refine, and ship web experiences.</p>
+        <span className="page-index" aria-hidden="true">01 / TOOLKIT</span>
+      </div>
       <div className={styles.grid}>
         {skillGroups.map((group, index) => (
-          <section key={group.title} className={styles.card} aria-labelledby={`skill-group-${index}`}>
+          <section key={group.title} className={styles.card} aria-labelledby={`skill-group-${index}`} data-reveal>
             <div className={styles.heading}>
               <span className={styles.number} aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
               <h2 id={`skill-group-${index}`} className={styles.title}>{group.title}</h2>

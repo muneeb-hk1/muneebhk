@@ -1,21 +1,28 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
+import { FiArrowUpRight, FiMenu, FiX } from "react-icons/fi";
 import ThemeToggle from "./ThemeToggle";
-import { container, interactive, muted } from "../lib/styles";
+
+const links = [{ href: "/", label: "Home" }, { href: "/tech", label: "Skills" }, { href: "/experience", label: "Experience" }, { href: "/projects", label: "Projects" }];
 
 export default function Navbar() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
   return (
-    <header className={`flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-3 min-[801px]:min-h-16 ${container}`}>
-      <Link href="/" className={`inline-flex min-h-11 items-center gap-[11px] text-sm font-normal tracking-[2.5px] uppercase min-[701px]:text-base min-[701px]:tracking-[3px] ${interactive}`} aria-label="Muneeb — Home">
-        <span className="size-[7px] rounded-full bg-[#737580] [html[data-theme=dark]_&]:bg-[#94949f]" aria-hidden="true" />Muneeb
-      </Link>
-      <nav className={`order-3 flex w-full flex-wrap gap-x-7 gap-y-1 text-sm leading-[22px] min-[801px]:order-none min-[801px]:ml-auto min-[801px]:w-auto ${muted}`} aria-label="Main navigation">
-        <Link className={`inline-flex min-h-11 items-center ${interactive}`} href="/">Home</Link>
-        <Link className={`inline-flex min-h-11 items-center ${interactive}`} href="/tech">Skills</Link>
-        <Link className={`inline-flex min-h-11 items-center ${interactive}`} href="/experience">Experience</Link>
-        <Link className={`inline-flex min-h-11 items-center ${interactive}`} href="/projects">Projects</Link>
-        <a className={`inline-flex min-h-11 items-center gap-1 ${interactive}`} href="https://wa.me/919569034040" target="_blank" rel="noopener noreferrer">Contact <span aria-hidden="true">↗</span></a>
-      </nav>
-      <ThemeToggle />
+    <header className="site-header">
+      <div className="nav-inner site-container">
+        <Link href="/" className="wordmark" aria-label="Muneeb — Home" onClick={() => setOpen(false)}>
+          <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>Muneeb<span className="brand-period">.</span>
+        </Link>
+        <nav id="main-navigation" className={`main-nav ${open ? "is-open" : ""}`} aria-label="Main navigation">
+          {links.map((link) => <Link key={link.href} href={link.href} className="nav-link" aria-current={pathname === link.href ? "page" : undefined} onClick={() => setOpen(false)}>{link.label}</Link>)}
+          <a className="nav-contact" href="https://wa.me/919569034040" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>Contact <FiArrowUpRight aria-hidden="true" /></a>
+        </nav>
+        <div className="nav-actions"><ThemeToggle /><button className="menu-toggle" type="button" aria-label={open ? "Close navigation" : "Open navigation"} aria-expanded={open} aria-controls="main-navigation" onClick={() => setOpen(!open)}>{open ? <FiX /> : <FiMenu />}</button></div>
+      </div>
     </header>
   );
 }

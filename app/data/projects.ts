@@ -1,6 +1,7 @@
 export const projectData = [
   {
     title: "Lestow.com",
+    featured: true,
     link: "https://lestow.com/",
     category: "Website editing",
     des1: "Built editing controls for changing page content and rearranging sections in Lestow’s website builder. Connected those changes to the live preview, letting users see each update as they go. The focus was on making a page easy to edit without writing code."

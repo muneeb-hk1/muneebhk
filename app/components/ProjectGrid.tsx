@@ -1,22 +1,38 @@
+import { FiArrowUpRight, FiGlobe, FiLayout, FiBarChart2 } from "react-icons/fi";
 import { projectData } from "../data/projects";
-import { bodyCopy, border, interactive } from "../lib/styles";
+
+const icons = [FiLayout, FiGlobe, FiBarChart2];
+
+function ProjectVisual({ index }: { index: number }) {
+  const Icon = icons[index];
+  return (
+    <div className={`project-visual visual-${index}`} aria-hidden="true">
+      <div className="visual-grid" />
+      <div className="mini-window"><div className="window-bar"><span /><span /><span /><i /></div><div className="window-content">
+        {index === 0 ? <><div className="editor-sidebar"><i /><i /><i /><i /></div><div className="editor-page"><div className="editor-heading" /><div className="editor-line" /><div className="editor-line short" /><div className="editor-button" /><div className="editor-blocks"><i /><i /><i /></div></div><div className="editor-cursor">↖</div></> : index === 1 ? <><div className="globe-orbit"><FiGlobe /></div><div className="travel-search"><i /><i /><span>↗</span></div><div className="travel-cards"><i /><i /><i /></div></> : <><div className="dashboard-sidebar"><i /><i /><i /></div><div className="dashboard-main"><div className="dashboard-stats"><i /><i /><i /></div><div className="chart-bars">{[40, 65, 45, 80, 60, 95, 75, 100].map((height, i) => <i key={i} style={{ height: `${height}%` }} />)}</div><div className="dashboard-records"><i /><i /></div></div></>}
+      </div></div>
+      <div className="project-visual-icon"><Icon /></div>
+      <span className="visual-index">0{index + 1} / PROJECT</span>
+    </div>
+  );
+}
 
 export default function ProjectGrid() {
   return (
-    <div className="grid grid-cols-1 gap-x-[50px] gap-y-9 min-[701px]:grid-cols-2">
+    <div className="project-grid">
       {projectData.map((project, index) => (
-        <article className={`group border-t pt-5 ${border}`} key={project.link}>
-          <p className="mb-3 flex items-center gap-3 text-[11px] leading-5 tracking-[1.5px] text-[#838895] uppercase">
-            <span aria-hidden="true">0{index + 1}</span><span>{project.category}</span>
-          </p>
-          <h3 className="mb-2 text-xl leading-7 font-normal">
-            <a className={`flex min-h-11 items-center justify-between gap-4 hover:underline hover:underline-offset-4 ${interactive}`} href={project.link} target="_blank" rel="noopener noreferrer">
-              <span>{project.title}</span>
-              <span className="text-[#838895] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true">↗</span>
-              <span className="sr-only">(opens in a new tab)</span>
-            </a>
-          </h3>
-          <p className={bodyCopy}>{project.des1}</p>
+        <article className={`project-card${project.featured ? " featured-project" : ""}`} key={project.link} data-reveal>
+          <a className="project-image-link" href={project.link} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${project.title} (opens in a new tab)`}><ProjectVisual index={index} /><span className="project-visit"><FiArrowUpRight aria-hidden="true" /></span></a>
+          <div className="project-detail">
+            {project.featured && <div className="featured-project-labels"><span className="eyebrow">Featured project</span><span className="project-current"><span className="status-dot" />Currently working on</span></div>}
+            <p className="eyebrow"><span>0{index + 1}</span>{project.category}</p>
+            <h3><a href={project.link} target="_blank" rel="noopener noreferrer">{project.title}<FiArrowUpRight aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a></h3>
+            <p className="body-copy">{project.des1}</p>
+            {project.featured && <>
+              <ul className="project-capabilities" aria-label="Lestow project highlights"><li>Content editing</li><li>Drag & drop</li><li>Live preview</li></ul>
+              <a className="button featured-project-cta" href={project.link} target="_blank" rel="noopener noreferrer">Explore Lestow.com <FiArrowUpRight aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a>
+            </>}
+          </div>
         </article>
       ))}
     </div>
