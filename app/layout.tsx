@@ -5,21 +5,28 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Motion from "./components/Motion";
 
-const generalSans = localFont({
+const jakarta = localFont({
   src: [
-    { path: "../public/font/GeneralSans-Regular.otf", weight: "400", style: "normal" },
-    { path: "../public/font/GeneralSans-Semibold.otf", weight: "600", style: "normal" },
+    { path: "../public/font/PlusJakartaSans-Regular.woff2", weight: "400" },
+    { path: "../public/font/PlusJakartaSans-SemiBold.woff2", weight: "600" },
   ],
   variable: "--font-sans",
   display: "swap",
 });
-export const metadata: Metadata = { title: "Muneeb | Frontend UI Developer" };
-const themeScript = `(function(){var theme;try{theme=localStorage.getItem('portfolio-theme')}catch(e){}if(theme!=='light'&&theme!=='dark'){theme='light'}document.documentElement.dataset.theme=theme})();`;
+const degular = localFont({
+  src: [
+    { path: "../public/font/DegularDisplay-Regular.woff2", weight: "400" },
+    { path: "../public/font/DegularDisplay-Bold.woff2", weight: "700" },
+    { path: "../public/font/DegularDisplay-Black.woff2", weight: "900" },
+  ],
+  variable: "--font-display",
+  display: "swap",
+});
+export const metadata: Metadata = { title: "Muneeb Hasan Khan | Software Engineer", description: "Software Engineer with 4 years of experience in React, Next.js, TypeScript, and Node.js. Explore Lestow, VisitsVisa, ShipSafer, and Vspagy." };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="light" className={generalSans.variable} suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
+    <html lang="en" data-theme="light" className={`${jakarta.variable} ${degular.variable}`}>
       <body>
         <a className="skip-link" href="#main-content">Skip to content</a>
         <Navbar />

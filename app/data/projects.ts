@@ -1,21 +1,31 @@
 export const projectData = [
   {
-    title: "Lestow.com",
+    title: "Lestow",
     featured: true,
     link: "https://lestow.com/",
-    category: "Website editing",
-    des1: "Built editing controls for changing page content and rearranging sections in Lestow’s website builder. Connected those changes to the live preview, letting users see each update as they go. The focus was on making a page easy to edit without writing code."
+    category: "AI website builder",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Redis"],
+    des1: "Own the editor, live preview, and custom-domain publishing for Lestow, an AI website builder. Build reusable editing workflows for themes, sections, layouts, and content so users can customize AI-generated websites without writing code."
   },
   {
-    title: "Visitsvisa.com",
+    title: "VisitsVisa",
     link: "https://visitsvisa.com/",
-    category: "Visa search",
-    des1: "For VisitsVisa, my focus was helping travelers find the right information before applying. Frontend changes covered page layouts, navigation, and how content fits on different screens, keeping country details readable whether someone is browsing on a phone or a desktop."
+    category: "Visa application platform",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
+    des1: "Worked on the frontend of a visa application platform covering 190+ destinations. Built responsive destination listings and application pages for 100+ countries, with eVisa, ETA, and arrival-card filters, helping travelers find visa types and processing times and apply online."
+  },
+  {
+    title: "ShipSafer",
+    link: "https://shipsafer.vercel.app/",
+    category: "Developer workflow",
+    technologies: ["Next.js", "GitHub integration", "Repository & PR workflows"],
+    des1: "Built a GitHub workspace that brings public and private repositories and open pull requests into one place. Repository-level PR views and automatic refreshes help developers track changes without switching between tabs."
   },
   {
     title: "Vspagy Advisor Dashboard",
     link: "https://muneeb-hk1.github.io/vspagy/",
-    category: "Advisor records",
-    des1: "Recreated an advisor referral dashboard using JavaScript and CSS, with totals and individual records laid out for quick reading. Added a demo sign-in flow with phone-number checks and code boxes that move focus as users type. Adjusted the layout to fit smaller screens."
+    category: "Advisor referral dashboard",
+    technologies: ["JavaScript", "HTML", "CSS", "Bootstrap"],
+    des1: "Built an advisor dashboard showing referral totals, completion counts, and individual advisor records. Added a demo phone/OTP sign-in flow with numeric validation, automatic input focus, resend states, and contact-update feedback."
   }
 ];
