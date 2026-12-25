@@ -1,0 +1,381 @@
+{
+  "seo": {
+    "title": "Muneeb Hasan Khan — Software Engineer",
+    "description": "Software Engineer focused on product engineering, software reliability, developer infrastructure, and AI-powered engineering tools. Building ShipSafer."
+  },
+  "nav": [
+    { "href": "/", "label": "Home" },
+    { "href": "/#about", "label": "About" },
+    { "href": "/projects/shipsafer", "label": "ShipSafer" },
+    { "href": "/projects", "label": "Projects" },
+    { "href": "/experience", "label": "Experience" },
+    { "href": "/tech", "label": "Expertise" }
+  ],
+  "profile": {
+    "name": "Muneeb Hasan Khan",
+    "shortName": "Muneeb",
+    "role": "Software Engineer",
+    "positioning": "Thinking in products, building through engineering.",
+    "email": "muneebkhan9569@gmail.com",
+    "phone": "+91-9569034040",
+    "phoneHref": "tel:+919569034040",
+    "experience": "Nearly 4 years of experience",
+    "experienceShort": "~4 Years",
+    "resumeUrl": "/muneeb_sde_resume.pdf",
+    "github": "https://github.com/muneeb-hk1",
+    "githubLabel": "github.com/muneeb-hk1",
+    "linkedin": "https://www.linkedin.com/in/muneebhk/",
+    "linkedinLabel": "linkedin.com/in/muneebhk",
+    "x": "https://x.com/muneeb_hk",
+    "location": "Noida, India",
+    "availability": "Available for engineering opportunities",
+    "heroTitle": "Building reliable software. Solving real engineering problems.",
+    "heroDescription": "I build production-grade web applications with a focus on software architecture, performance, developer experience, and release reliability. Currently building ShipSafer — an AI-powered release intelligence platform.",
+    "aboutTitle": "Beyond interfaces. Towards better software.",
+    "about": [
+      "I'm Muneeb Hasan Khan, a Software Engineer with 4years of experience in building production web applications.",
+      "I focus on architecture, APIs, testing, and software that stays reliable after release. At CSS Founder I own Lestow editing, live preview, and publishing. Outside of work, I'm building ShipSafer."
+    ],
+    "exploringTitle": "Software engineering, developer infrastructure, and artificial intelligence.",
+    "exploring": [
+      "My current interests lie at the intersection of software engineering, developer infrastructure, and artificial intelligence.",
+      "Through ShipSafer, I'm exploring how AI agents, repository intelligence, automated testing, and release risk analysis can improve the way engineering teams deliver software.",
+      "I'm also expanding my understanding of backend systems, database architecture, distributed systems, event-driven workflows, and cloud infrastructure."
+    ],
+    "contactTitle": "Let's build something meaningful.",
+    "contact": [
+      "Open to software engineering roles, technical collaborations, and conversations about building better software."
+    ],
+    "summary": "Software Engineer with nearly four years of experience building and maintaining production web applications. Focused on component architecture, state management, API contracts, application performance, automated testing, and production reliability."
+  },
+  "heroStats": [
+    { "value": "~4 Years", "label": "Engineering experience" },
+    { "value": "APIs", "label": "REST contracts and async states" },
+    { "value": "Testing", "label": "Components and failed requests" },
+    { "value": "Weekly", "label": "Production releases" }
+  ],
+  "experience": [
+    {
+      "company": "CSS Founder",
+      "role": "Software Engineer",
+      "period": "June 2024 – Present",
+      "location": "Noida, India",
+      "current": true,
+      "summary": "Building and maintaining production web products with ownership across feature development, component architecture, API integration, testing, and software delivery.",
+      "details": [
+        "Own critical editing, preview, and publishing workflows for Lestow.",
+        "Maintain shared component architecture across multiple applications.",
+        "Collaborate on API contracts and application failure states.",
+        "Review, test, and validate AI-assisted code before integration.",
+        "Investigate production issues and contribute to weekly releases."
+      ]
+    },
+    {
+      "company": "Get Web India",
+      "role": "Frontend UI Developer",
+      "period": "January 2023 – April 2024",
+      "location": "Noida, India",
+      "current": false,
+      "summary": "Developed responsive production web applications, focusing on reusable UI architecture, cross-browser compatibility, state management, and REST API integration.",
+      "details": []
+    }
+  ],
+  "expertise": [
+    {
+      "title": "Application Architecture",
+      "body": "Component composition, reusable abstractions, modular architecture, state management and separation of concerns."
+    },
+    {
+      "title": "Backend & Data",
+      "body": "REST API integration, API contracts, server-side logic, authentication and database fundamentals."
+    },
+    {
+      "title": "Web Performance",
+      "body": "Rendering performance, Lighthouse analysis, responsive interfaces and application optimization."
+    },
+    {
+      "title": "Software Reliability",
+      "body": "Error handling, automated testing, failure scenarios, production debugging and regression prevention."
+    },
+    {
+      "title": "Release Engineering",
+      "body": "Version control, pull requests, code reviews, CI/CD pipelines and production deployments."
+    },
+    {
+      "title": "Developer Experience",
+      "body": "Shared component libraries, development tooling, AI-assisted engineering and workflow automation."
+    }
+  ],
+  "philosophy": [
+    {
+      "title": "Understand before implementing.",
+      "body": "Good software starts with understanding the problem, constraints, and expected behavior — not immediately writing code."
+    },
+    {
+      "title": "Design for maintainability.",
+      "body": "Code should be understandable, reusable, and capable of evolving without unnecessary complexity."
+    },
+    {
+      "title": "Treat failure as part of the system.",
+      "body": "Loading states, failed requests, unexpected data, and edge cases deserve the same attention as successful execution."
+    },
+    {
+      "title": "Ship with evidence.",
+      "body": "A feature is not complete simply because it works locally. Testing, code reviews, and validation are essential parts of software delivery."
+    },
+    {
+      "title": "Use AI as a tool, not a substitute for engineering.",
+      "body": "AI can accelerate implementation, but understanding, validating, and maintaining the resulting software remain the engineer's responsibility."
+    }
+  ],
+  "technicalStack": [
+    { "domain": "Programming", "technologies": "JavaScript, TypeScript" },
+    { "domain": "Frontend engineering", "technologies": "React.js, Next.js" },
+    { "domain": "Backend development", "technologies": "Node.js, REST APIs, GraphQL" },
+    { "domain": "Data & storage", "technologies": "PostgreSQL, MongoDB, Redis" },
+    { "domain": "State management", "technologies": "Redux, Context API" },
+    { "domain": "Testing", "technologies": "Jest, React Testing Library" },
+    { "domain": "Code quality", "technologies": "ESLint, Prettier" },
+    { "domain": "Performance", "technologies": "Lighthouse, Chrome DevTools" },
+    { "domain": "CI/CD", "technologies": "GitHub Actions, Vercel" },
+    { "domain": "Version control", "technologies": "Git, GitHub" },
+    { "domain": "Interface engineering", "technologies": "Tailwind CSS, Material UI, Ant Design" }
+  ],
+  "shipsafer": {
+    "title": "ShipSafer",
+    "subtitle": "AI Release Intelligence Agent",
+    "status": "Independent product · In development",
+    "flagship": "Flagship project",
+    "tagline": "The intelligence layer between code and production.",
+    "summary": "ShipSafer is designed to help engineering teams understand what changed, what might break, and whether a release has sufficient evidence to move into production.",
+    "headline": "Ship faster without compromising reliability.",
+    "intro": "ShipSafer is an independent engineering product I'm building to address a fundamental problem in modern software development: understanding the consequences of a code change before it reaches production.",
+    "complement": "Traditional CI/CD pipelines execute predefined checks. ShipSafer aims to complement those pipelines by understanding the context behind changes, identifying affected systems, determining what needs to be tested, and interpreting the resulting evidence.",
+    "tags": [
+      "Developer Infrastructure",
+      "GitHub Integration",
+      "AI Agents",
+      "Release Engineering",
+      "Software Reliability"
+    ],
+    "live": "https://shipsafer.vercel.app/",
+    "caseStudy": "/projects/shipsafer",
+    "currentDevelopment": "Building the foundation for GitHub authentication, repository access, installation management, and the change intelligence workflow.",
+    "vision": "To become the intelligence layer between code and production, integrating with existing engineering workflows rather than replacing them.",
+    "focus": [
+      { "title": "Change Intelligence", "body": "Understanding pull requests, code differences, and repository context.", "status": "In development" },
+      { "title": "Impact Analysis", "body": "Identifying potentially affected components, routes, APIs, and dependencies.", "status": "Planned" },
+      { "title": "Autonomous Testing", "body": "Generating and executing context-aware browser and API tests.", "status": "Planned" },
+      { "title": "Root Cause Analysis", "body": "Investigating failures through execution evidence, logs, and network errors.", "status": "Planned" },
+      { "title": "Release Risk Intelligence", "body": "Producing evidence-based assessments to support release decisions.", "status": "Planned" },
+      { "title": "Production Intelligence", "body": "Connecting production regressions with relevant code changes.", "status": "Planned" }
+    ],
+    "concepts": [
+      "GitHub App architecture",
+      "OAuth",
+      "Installation-based permissions",
+      "Webhooks",
+      "Server-side authentication",
+      "Dependency analysis",
+      "Event-driven architecture",
+      "Test orchestration",
+      "CI/CD integration"
+    ],
+    "architecture": [
+      {
+        "title": "GitHub App and installation access",
+        "body": "Repository access is designed around a GitHub App, OAuth, and installation-based permissions so ShipSafer can work inside an organization's existing GitHub workflow."
+      },
+      {
+        "title": "Server-side authentication",
+        "body": "Authentication and installation state stay on the server. The product foundation currently covers GitHub authentication, repository access, and installation management."
+      },
+      {
+        "title": "Change intelligence workflow",
+        "body": "The first analysis path reads pull requests, code differences, and repository context. Later stages are planned to map impact, orchestrate tests, and interpret evidence."
+      },
+      {
+        "title": "Complement CI/CD",
+        "body": "ShipSafer is designed to sit between code and production. GitHub and CI/CD continue to run the existing workflow; ShipSafer is meant to interpret what a change can affect."
+      }
+    ],
+    "challenges": [
+      "Understanding a change requires repository context, not only the diff.",
+      "Impact analysis has to connect components, routes, APIs, and dependencies without inventing certainty.",
+      "Test orchestration is only useful if the generated checks match the change.",
+      "Release decisions need evidence. A passing pipeline is not the same as a safe release."
+    ],
+    "roadmap": [
+      { "phase": "Now", "body": "GitHub authentication, repository access, installation management, and the change intelligence workflow." },
+      { "phase": "Next", "body": "Impact analysis across components, routes, APIs, and dependencies." },
+      { "phase": "Later", "body": "Autonomous testing, root cause analysis, release risk intelligence, and production intelligence." }
+    ]
+  },
+  "projects": [
+    {
+      "title": "ShipSafer",
+      "slug": "shipsafer",
+      "visual": "shipsafer",
+      "highlight": true,
+      "href": "/projects/shipsafer",
+      "external": false,
+      "category": "Independent product · In development",
+      "technologies": [
+        "Developer Infrastructure",
+        "GitHub Integration",
+        "AI Agents",
+        "Release Engineering",
+        "Software Reliability"
+      ],
+      "summary": "ShipSafer is designed to help engineering teams understand what changed, what might break, and whether a release has sufficient evidence to move into production."
+    },
+    {
+      "title": "Lestow",
+      "slug": "lestow",
+      "visual": "editor",
+      "highlight": false,
+      "href": "https://lestow.com/",
+      "external": true,
+      "category": "Professional project · AI-powered SaaS",
+      "kicker": "From AI-generated websites to production-ready experiences.",
+      "technologies": ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Redis"],
+      "summary": "An AI-powered website builder that enables businesses to generate, customize, preview, and publish websites without writing code.",
+      "detail": "Contributing to the development of a SaaS platform that transforms AI-generated website content into customizable, publishable web experiences.",
+      "metrics": [],
+      "contributions": [
+        "Developed reusable editing workflows for themes, sections, layouts, and dynamic content.",
+        "Owned live preview functionality, enabling users to visualize website changes during editing.",
+        "Developed custom-domain publishing workflows for business users.",
+        "Maintained a shared component library across the product and multiple client applications.",
+        "Collaborated with backend engineers to define REST API contracts and handle asynchronous application states.",
+        "Implemented automated tests for component behavior, failed API requests, and critical user interactions.",
+        "Investigated production issues and contributed to weekly software releases."
+      ],
+      "engineeringFocus": "Component architecture, state synchronization, API integration, reusable abstractions, application reliability, automated testing, and continuous delivery.",
+      "cta": "Visit Lestow"
+    },
+    {
+      "title": "VisitsVisa",
+      "slug": "visitsvisa",
+      "visual": "visa",
+      "highlight": false,
+      "href": "https://visitsvisa.com/",
+      "external": true,
+      "category": "Professional project · Travel technology",
+      "kicker": "Simplifying global visa applications through software.",
+      "technologies": ["Next.js", "TypeScript", "Tailwind CSS"],
+      "summary": "A digital visa application platform covering more than 190 destinations, helping travellers discover visa requirements and apply online.",
+      "detail": "Worked on the frontend engineering of a travel technology platform that simplifies visa discovery and online applications across international destinations.",
+      "metrics": [
+        { "value": "190+", "label": "Platform destinations" },
+        { "value": "100+", "label": "Countries covered by developed pages" }
+      ],
+      "contributions": [
+        "Developed responsive destination listing and visa application pages covering more than 100 countries.",
+        "Implemented filtering workflows for eVisa, electronic travel authorization, and arrival card categories.",
+        "Translated complex travel requirements into structured, accessible user experiences.",
+        "Built consistent interfaces for destination selection, visa discovery, and application journeys."
+      ],
+      "engineeringFocus": "Data-driven interfaces, reusable components, conditional rendering, filtering logic, responsive architecture, and complex user workflows.",
+      "cta": "Visit VisitsVisa"
+    }
+  ],
+  "pages": {
+    "home": {
+      "aboutKicker": "About me",
+      "aboutLink": "Professional experience",
+      "projectsTitle": "Selected engineering projects.",
+      "projectsCopy": "Lestow and VisitsVisa, presented as engineering case studies: the problem, the contribution, and the technical focus.",
+      "projectsCta": "All projects",
+      "experienceKicker": "Professional experience",
+      "experienceLink": "Full experience",
+      "experienceTitle": "Professional journey.",
+      "expertiseKicker": "Engineering expertise",
+      "expertiseLink": "Technical stack",
+      "expertiseTitle": "Engineering problems I can work on.",
+      "philosophyKicker": "Engineering philosophy",
+      "philosophyTitle": "How I think about engineering.",
+      "exploringKicker": "Currently exploring",
+      "contactKicker": "Contact",
+      "contactCta": "Let’s talk",
+      "shipsaferCaseStudy": "Read the case study",
+      "shipsaferExplore": "Explore ShipSafer",
+      "shipsaferLive": "View the product site",
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    },
+    "projects": {
+      "seoTitle": "Selected engineering projects — Muneeb Hasan Khan",
+      "seoDescription": "Engineering case studies for ShipSafer, Lestow, and VisitsVisa: the problem, the contribution, and the technical focus.",
+      "kicker": "Selected engineering projects",
+      "title": "Projects",
+      "copy": "Instead of presenting projects as a collection of websites, these are engineering case studies: the problem, the contribution, and the technical challenges.",
+      "index": "03 / WORK",
+      "caseStudyLink": "Read the ShipSafer case study"
+    },
+    "experience": {
+      "seoTitle": "Professional experience — Muneeb Hasan Khan",
+      "kicker": "Professional experience",
+      "title": "Experience",
+      "index": "05 / JOURNEY"
+    },
+    "tech": {
+      "seoTitle": "Engineering expertise — Muneeb Hasan Khan",
+      "seoDescription": "Engineering expertise across application architecture, backend and data, web performance, software reliability, release engineering, and developer experience.",
+      "kicker": "Engineering expertise",
+      "title": "Expertise",
+      "copy": "The engineering problems I can work on, followed by the technical stack used across those areas.",
+      "index": "06 / EXPERTISE",
+      "stackKicker": "Technical stack",
+      "stackTitle": "Engineering domain and technologies.",
+      "domainLabel": "Engineering domain",
+      "technologiesLabel": "Technologies"
+    },
+    "shipsafer": {
+      "seoTitle": "ShipSafer — AI Release Intelligence Agent",
+      "seoDescription": "ShipSafer is an independent release intelligence product in development. It is designed to help engineering teams understand code changes, identify potential regressions, and make better-informed release decisions.",
+      "index": "02 / FLAGSHIP",
+      "liveCta": "View the product site",
+      "projectsCta": "All projects",
+      "focusKicker": "Engineering focus",
+      "focusTitle": "What ShipSafer is designed to do.",
+      "progressKicker": "Current development",
+      "progressTitle": "Foundation in progress.",
+      "architectureKicker": "Architecture",
+      "architectureTitle": "Technical decisions.",
+      "challengesKicker": "Engineering challenges",
+      "challengesTitle": "Why this is an engineering problem.",
+      "roadmapKicker": "Roadmap",
+      "roadmapTitle": "Now, next, and later.",
+      "visionKicker": "Product vision",
+      "visionTitle": "Between code and production."
+    }
+  },
+  "labels": {
+    "talk": "Let’s talk",
+    "email": "Email",
+    "call": "Call",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "resume": "Résumé",
+    "resumeDownload": "Download the PDF",
+    "resumeView": "View my résumé",
+    "emailMe": "Email me",
+    "follow": "Follow me",
+    "portfolio": "Portfolio",
+    "projects": "Projects",
+    "contact": "Contact",
+    "selectedWork": "Selected work",
+    "expertise": "Expertise",
+    "experience": "Experience",
+    "about": "About",
+    "home": "Home",
+    "backToTop": "Back to top",
+    "open": "Open",
+    "caseStudy": "Case study",
+    "flagship": "Flagship project",
+    "contributions": "Engineering contributions",
+    "focus": "Engineering focus",
+    "stack": "Stack"
+  }
+}

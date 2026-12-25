@@ -10,7 +10,7 @@ function subscribe(callback: () => void) {
 }
 
 export default function ThemeToggle() {
-  const theme = useSyncExternalStore(subscribe, () => document.documentElement.dataset.theme || "light", () => "light");
+  const theme = useSyncExternalStore(subscribe, () => document.documentElement.dataset.theme || "dark", () => "dark");
   function toggleTheme() {
     const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = nextTheme;
@@ -20,8 +20,7 @@ export default function ThemeToggle() {
   return (
     <button className="theme-toggle" type="button" onClick={toggleTheme}
       aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`} title={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}>
-      <FiSun className="hidden size-5 stroke-[1.7] [html[data-theme=dark]_&]:block" aria-hidden="true" />
-      <FiMoon className="size-5 stroke-[1.7] [html[data-theme=dark]_&]:hidden" aria-hidden="true" />
+      {theme === "dark" ? <FiSun aria-hidden="true" /> : <FiMoon aria-hidden="true" />}
     </button>
   );
 }

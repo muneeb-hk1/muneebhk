@@ -1,32 +1,41 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
+import { IBM_Plex_Mono, Instrument_Serif, Schibsted_Grotesk } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Motion from "./components/Motion";
+import { data } from "../data";
 
-const jakarta = localFont({
-  src: [
-    { path: "../public/font/PlusJakartaSans-Regular.woff2", weight: "400" },
-    { path: "../public/font/PlusJakartaSans-SemiBold.woff2", weight: "600" },
-  ],
+const sans = Schibsted_Grotesk({
+  subsets: ["latin"],
   variable: "--font-sans",
   display: "swap",
 });
-const degular = localFont({
-  src: [
-    { path: "../public/font/DegularDisplay-Regular.woff2", weight: "400" },
-    { path: "../public/font/DegularDisplay-Bold.woff2", weight: "700" },
-    { path: "../public/font/DegularDisplay-Black.woff2", weight: "900" },
-  ],
-  variable: "--font-display",
+const serif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: "italic",
+  variable: "--font-serif",
   display: "swap",
 });
-export const metadata: Metadata = { title: "Muneeb Hasan Khan | Software Engineer", description: "Software Engineer with 4 years of experience in React, Next.js, TypeScript, and Node.js. Explore Lestow, VisitsVisa, ShipSafer, and Vspagy." };
+const mono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-mono-face",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: data.seo.title,
+  description: data.seo.description,
+};
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="light" className={`${jakarta.variable} ${degular.variable}`}>
+    <html lang="en" data-theme="dark" className={`${sans.variable} ${serif.variable} ${mono.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `try{var t=localStorage.getItem("portfolio-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}` }} />
+      </head>
       <body>
         <a className="skip-link" href="#main-content">Skip to content</a>
         <Navbar />
