@@ -225,8 +225,9 @@ html[data-theme="light"] .hero-art pre { opacity: .5; }
   margin-bottom: 14px;
   display: grid;
   place-items: center;
-  border-radius: 22px 28px 22px 28px;
-  background: var(--green);
+  border-radius: 100%;
+  background: transparent;
+  /* background: var(--green); */
   color: var(--on-accent);
   font-size: 32px;
   font-weight: 700;

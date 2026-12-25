@@ -13,8 +13,8 @@ export default function Home() {
       <section className="hero" aria-labelledby="intro-title">
         <HeroAurora />
         <div className="hero-content">
-          <div className="hero-mark" aria-hidden="true">m</div>
-          <p className="hero-kicker">{profile.availability}</p>
+          <div className="hero-mark" aria-hidden="true"></div>
+          {/* <p className="hero-kicker">{profile.availability}</p> */}
           <h1 id="intro-title">{profile.name}<em>.</em></h1>
           <p className="hero-role">{profile.role}</p>
           <p className="hero-positioning">{profile.positioning}</p>
